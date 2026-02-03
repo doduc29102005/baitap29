@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đèn kéo quân </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Đèn kéo quân </h2>
+
+<div class="scene">
+    <div class="carousel" id="carousel">
+        <div class="face"><img src="img/1.jpg"></div>
+        <div class="face"><img src="img/2.jpg"></div>
+        <div class="face"><img src="img/3.jpg"></div>
+        <div class="face"><img src="img/4.jpg"></div>
+        <div class="face"><img src="img/5.jpg"></div>
+        <div class="face"><img src="img/6.jpg"></div>
+    </div>
+</div>
+
+<div class="controls">
+    <button onclick="start()">▶ Start</button>
+    <button onclick="stop()">⏸ Stop</button>
+    <button onclick="reverse()">🔄 Đảo chiều</button>
+    <br><br>
+    Tốc độ:
+    <input type="range" min="1" max="10" value="5" id="speed">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
